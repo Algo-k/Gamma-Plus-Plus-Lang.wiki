@@ -31,8 +31,32 @@ Inherited from inum and every primary type or user defined type ( like a class )
 ## **float & float(x)**
 These are primary types that implement ifloat the number (x) is size in bit they are float32 and float64. float is equivalent with float32.
 
+## **bool**
+Is Boolean type and its value always is true or false.
 
+## **ichar**
+Is primary interface for character types.
 
+## **char**
+Is primary type for one byte ASCII characters and implements ichar.
+
+## **wchar**
+Is primary type for two byte UNICODE characters and implements ichar.
+
+## **istring**
+Is primary interface for string types.
+
+## **iiter**
+Is primary interface for iterable types. It is used in foreach loops.
+
+## **ienum**
+Is primary interface for enumerable types. It is used in generics.
+
+## **ifunc**
+Is primary interface for function signatures. It is used in generics.
+
+## **iclass**
+Is primary interface for classes. It is used in generics.
 
 
 
