@@ -3,4 +3,8 @@
 Welcome to the Gamma-Plus-Plus-Lang wiki!
 I will publish Gamma syntax and compiler manual information here in future. 
 
+### Syntax
+For syntax of Gamma Plus Plus click here:
+[Syntax](https://github.com/Algo-k/Gamma-Plus-Plus-Lang/wiki/Syntax)
 
+### Compiler and Tools
