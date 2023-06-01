@@ -8,3 +8,4 @@ For syntax of Gamma Plus Plus click here:
 [Syntax](https://github.com/Algo-k/Gamma-Plus-Plus-Lang/wiki/Syntax)
 
 ### Compiler and Tools
+This session is currently empty.
