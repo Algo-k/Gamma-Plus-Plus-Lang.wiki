@@ -17,10 +17,10 @@ If right site of this pointer be barrower then this pointer assigns simply as ot
 But if right site of this pointer be owner two scenario may happens. 1- first pointer loss ownership and second ( composite ) pointer earn ownership.
 2- First pointer stay owner and second ( composite ) pointer become barrower. In this case we should use postfix tilde ( ~ ) ( Barrow Operator ) after name of first ( right side ) pointer.
 Following code defines a composite pointer to a 32 bit integer.
-> #int cp;
+> #int cp;<br/>
 In following code cp become barrower of the memory that bp is its barrower:
-> cp = bp;
+> cp = bp;<br/>
 In following code ownership of memory is transferred from op to cp.
-> cp = op;
+> cp = op;<br/>
 In following code cp becomes barrower of the memory that op owns it.
 > cp = op~;
