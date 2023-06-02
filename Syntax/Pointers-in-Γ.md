@@ -44,7 +44,7 @@ Pointer to member, point to a member in an object. Whereas object itself is owne
 Following example shows usage of this type of pointer.
 >class Example<br/>
  {<br/>
-     int value;<br/>
+ &nbsp;&nbsp;int value;<br/>
  }<br/>
  void main()<br/>
  {<br/>
