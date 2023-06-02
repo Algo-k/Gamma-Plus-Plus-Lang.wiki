@@ -48,7 +48,7 @@ Following example shows usage of this type of pointer.
 > }<br/>
 > void main()<br/>
 > {<br/>
->     <space>Example example;<br/>
+>     $~$Example example;<br/>
 >     Example.*int pv;<br/>
 >     pv = Example.&value;<br/>
 >     example.*pv = 5;<br/>
