@@ -39,3 +39,20 @@ Similar to share owner pointer, These type of pointers can share ownership of a 
 Following code defines a share composite pointer to a 32 bit integer.
 > (#)int scp;
 
+## Pointer to Member .*
+Pointer to member, point to a member in an object. Whereas object itself is owner of its members, this type of pointer is always barrower.<br/>
+Following example shows usage of this type of pointer.
+> class Example<br/>
+> {<br/>
+>     int value;<br/>
+> }<br/>
+> void main()<br/>
+> {<br/>
+>     Example example;<br/>
+>     Example.*int pv;<br/>
+>     pv = Example.&value;<br/>
+>     example.*pv = 5;<br/>
+> }<br/>
+
+
+
