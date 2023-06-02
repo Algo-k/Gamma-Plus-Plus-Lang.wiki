@@ -27,3 +27,15 @@ In following code ownership of memory is transferred from op to cp.
 
 In following code cp becomes barrower of the memory that op owns it.
 > cp = op~;
+
+## Share Owner pointer (^)
+This pointer is equivalent to std::shareptr< > in C++. These type of pointers can share ownership means several share owner pointer may owns one memory.
+Memory is released when all pointer loss ownership.
+Following code defines a share owner pointer to a 32 bit integer.
+> (^)int sop;
+
+## Share Composite pointer (#)
+Similar to share owner pointer, These type of pointers can share ownership of a memory also similar to composite pointer they can be only barrower.
+Following code defines a share composite pointer to a 32 bit integer.
+> (#)int scp;
+
