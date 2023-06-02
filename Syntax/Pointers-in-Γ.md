@@ -43,16 +43,18 @@ Following code defines a share composite pointer to a 32 bit integer.
 Pointer to member, point to a member in an object. Whereas object itself is owner of its members, this type of pointer is always barrower.<br/>
 Following example shows usage of this type of pointer.
 >class Example<br/>
- {<br/>
- &nbsp;&nbsp;int value;<br/>
- }<br/>
- void main()<br/>
- {<br/>
-     Example example;<br/>
-     Example.*int pv;<br/>
-     pv = Example.&value;<br/>
-     example.*pv = 5;<br/>
- }<br/>
+{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;int value;<br/>
+}<br/>
+void main()<br/>
+{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Example example;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Example.*int pv;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;pv = Example.&value;<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;example.*pv = 5;<br/>
+}<br/>
+
+
 
 
 
