@@ -42,8 +42,7 @@ Following code defines a share composite pointer to a 32 bit integer.
 ## Pointer to Member .*
 Pointer to member, point to a member in an object. Whereas object itself is owner of its members, this type of pointer is always barrower.<br/>
 Following example shows usage of this type of pointer.
->
- class Example<br/>
+>class Example<br/>
  {<br/>
      int value;<br/>
  }<br/>
