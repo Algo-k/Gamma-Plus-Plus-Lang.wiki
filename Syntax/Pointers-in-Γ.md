@@ -1,6 +1,6 @@
 # Pointers in Γ
 Gamma++ language is designed to be close to C and C++. This language similar to C and C++ use pointers but try to minimize unsafe memory management problems. There is no built-in garbage collector and if it is needed should be a design pattern or library.<br/>
-In gamma there exist several types of pointers.
+In gamma there exist several types of pointers. Gamma uses a wide range of operators for pointers because pointers are important in this language.
 ## Barrower Pointer *
 This type of pointer is called barrower pointer or row pointer. They are normal pointers in C++ language.
 Following code defines a barrower pointer to a 32 bit integer.
