@@ -48,10 +48,10 @@ Following example shows usage of this type of pointer.
 > }<br/>
 > void main()<br/>
 > {<br/>
->     &nbsp Example example;<br/>
->     &nbsp Example.*int pv;<br/>
->     &nbsp pv = Example.&value;<br/>
->     &nbsp example.*pv = 5;<br/>
+>     <space>Example example;<br/>
+>     Example.*int pv;<br/>
+>     pv = Example.&value;<br/>
+>     example.*pv = 5;<br/>
 > }<br/>
 
 
