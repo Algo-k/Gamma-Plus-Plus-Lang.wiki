@@ -1,4 +1,4 @@
-# Pointers in Γ
+# Pointers in Γ++
 Gamma++ language is designed to be close to C and C++. This language similar to C and C++ use pointers but try to minimize unsafe memory management problems. There is no built-in garbage collector and if it is needed should be a design pattern or library.<br/>
 In gamma there exist several types of pointers. Gamma uses a wide range of operators for pointers because pointers are important in this language.
 ## Barrower Pointer *
